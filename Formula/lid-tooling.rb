@@ -1,28 +1,28 @@
 class LidTooling < Formula
   desc "CLI and MCP server for Linked-Intent Development"
   homepage "https://github.com/EtaCassiopeia/lid-tooling"
-  version "0.4.1"
+  version "0.5.0"
   license "MIT OR Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/EtaCassiopeia/lid-tooling/releases/download/v0.4.1/lid-v0.4.1-aarch64-apple-darwin.tar.gz"
-      sha256 "ac13ab3b7d366936b7c5a9fd55049277f87d9a05baee8967af544ad8ef0d40a7"
+      url "https://github.com/EtaCassiopeia/lid-tooling/releases/download/v0.5.0/lid-v0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "2f2c0fb3da26549018395531f92b9720e79714f7fd93cc4c60a1671df033f1a8"
     end
     on_intel do
-      url "https://github.com/EtaCassiopeia/lid-tooling/releases/download/v0.4.1/lid-v0.4.1-x86_64-apple-darwin.tar.gz"
-      sha256 "c0bff70e1cd3d725f3fba4dea537ea1689f6b7129580a4910b497a77ecec11fe"
+      url "https://github.com/EtaCassiopeia/lid-tooling/releases/download/v0.5.0/lid-v0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "94ab8ef2db55868ba56b2410e14353501533e755510e2254c5fd4d7e3a725302"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/EtaCassiopeia/lid-tooling/releases/download/v0.4.1/lid-v0.4.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "462a28dda5f0377bbcd0e8537fb992097685fa968fd8649748937c508c9636b9"
+      url "https://github.com/EtaCassiopeia/lid-tooling/releases/download/v0.5.0/lid-v0.5.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1ea9dc43361db4f476348d602022e206adb3ee9872a1dea1b5f20a935ba33dc9"
     end
     on_arm do
-      url "https://github.com/EtaCassiopeia/lid-tooling/releases/download/v0.4.1/lid-v0.4.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e828ad7a3a433be19ba8d11d45ca4fe7761da9c69f595a92372ab20e5e6b1e0c"
+      url "https://github.com/EtaCassiopeia/lid-tooling/releases/download/v0.5.0/lid-v0.5.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d38d9f6c5d54b995e18337454b9637ebd93409838e0490f8f897dae9e03395cd"
     end
   end
 
